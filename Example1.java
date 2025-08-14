@@ -1,0 +1,10 @@
+
+package Lec2_Variable;
+public class Example1 {
+    public static void main(String[] args) {
+        int x=1;
+        int y=x + ++x - x-- - x++ + x - x--;
+        System.out.println("y= " +y);
+        System.out.println("x= " +x);
+    }
+}
